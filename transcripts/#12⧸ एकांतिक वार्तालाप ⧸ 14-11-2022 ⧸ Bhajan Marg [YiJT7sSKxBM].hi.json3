@@ -1,0 +1,4686 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 437120,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 2020,
+    "dDurationMs": 4530,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[संगीत]"
+    } ]
+  }, {
+    "tStartMs": 9610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 9620,
+    "dDurationMs": 3420,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पंकज",
+      "acAsrConf": 226
+    }, {
+      "utf8": " शर्मा",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जी",
+      "tOffsetMs": 1180,
+      "acAsrConf": 205
+    } ]
+  }, {
+    "tStartMs": 13070,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 13080,
+    "dDurationMs": 6539,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "राधा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " वल्लभ",
+      "tOffsetMs": 599,
+      "acAsrConf": 225
+    }, {
+      "utf8": " श्री",
+      "tOffsetMs": 1080,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हरिवंश",
+      "tOffsetMs": 1200,
+      "acAsrConf": 226
+    }, {
+      "utf8": " महाराज",
+      "tOffsetMs": 1559,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 16550,
+    "dDurationMs": 3069,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 16560,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जी",
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैं",
+      "tOffsetMs": 780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आपके",
+      "tOffsetMs": 960,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सत्संग",
+      "tOffsetMs": 1380,
+      "acAsrConf": 226
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1740,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लाभ",
+      "tOffsetMs": 2100,
+      "acAsrConf": 226
+    }, {
+      "utf8": " यूट्यूब",
+      "tOffsetMs": 2280,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2639,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 19609,
+    "dDurationMs": 1871,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 19619,
+    "dDurationMs": 3961,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "माध्यम",
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 181,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पिछले",
+      "tOffsetMs": 481,
+      "acAsrConf": 226
+    }, {
+      "utf8": " 2",
+      "tOffsetMs": 721,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वर्ष",
+      "tOffsetMs": 1080,
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1261,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ले",
+      "tOffsetMs": 1441,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रहा",
+      "tOffsetMs": 1561,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हूं",
+      "tOffsetMs": 1681,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 21470,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 21480,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जिसके",
+      "acAsrConf": 226
+    }, {
+      "utf8": " प्रणाम",
+      "tOffsetMs": 299,
+      "acAsrConf": 191
+    }, {
+      "utf8": " स्वरूप",
+      "tOffsetMs": 600,
+      "acAsrConf": 188
+    }, {
+      "utf8": " अखंड",
+      "tOffsetMs": 1080,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वृंदावन",
+      "tOffsetMs": 1379,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वास",
+      "tOffsetMs": 1680,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 23570,
+    "dDurationMs": 3610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 23580,
+    "dDurationMs": 7199,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "करके",
+      "acAsrConf": 226
+    }, {
+      "utf8": " भजन",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करने",
+      "tOffsetMs": 1020,
+      "acAsrConf": 226
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 1320,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 1740,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1859,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करता",
+      "tOffsetMs": 2039,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2220,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 27170,
+    "dDurationMs": 3609,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 27180,
+    "dDurationMs": 5879,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "तो",
+      "acAsrConf": 226
+    }, {
+      "utf8": " यही",
+      "tOffsetMs": 419,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 960,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ऐसा",
+      "tOffsetMs": 1259,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करने",
+      "tOffsetMs": 1620,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2519,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 2820,
+      "acAsrConf": 226
+    }, {
+      "utf8": " काफी",
+      "tOffsetMs": 2880,
+      "acAsrConf": 226
+    }, {
+      "utf8": " घबरा",
+      "tOffsetMs": 3240,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 30769,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 30779,
+    "dDurationMs": 4761,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जाता",
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 240,
+      "acAsrConf": 226
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 481,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बहुत",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " दारा",
+      "tOffsetMs": 1080,
+      "acAsrConf": 226
+    }, {
+      "utf8": " देता",
+      "tOffsetMs": 1320,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1500,
+      "acAsrConf": 226
+    }, {
+      "utf8": " महाराज",
+      "tOffsetMs": 1741,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जी",
+      "tOffsetMs": 1980,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 33049,
+    "dDurationMs": 2491,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 33059,
+    "dDurationMs": 2481,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "समाधान",
+      "acAsrConf": 226
+    }, {
+      "utf8": " करने",
+      "tOffsetMs": 241,
+      "acAsrConf": 189
+    } ]
+  }, {
+    "tStartMs": 37370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 37380,
+    "dDurationMs": 6380,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "एक",
+      "acAsrConf": 226
+    }, {
+      "utf8": " asatvriti",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1500,
+      "acAsrConf": 226
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 1859,
+      "acAsrConf": 226
+    }, {
+      "utf8": " shatvriti",
+      "tOffsetMs": 2040,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2580,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 3140,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 41510,
+    "dDurationMs": 2250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 41520,
+    "dDurationMs": 7800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सत्संग",
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 420,
+      "acAsrConf": 226
+    }, {
+      "utf8": " satvriti",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 43750,
+    "dDurationMs": 5570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 43760,
+    "dDurationMs": 8500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बढ़ती",
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1200,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कुशांग",
+      "tOffsetMs": 2200,
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2740,
+      "acAsrConf": 226
+    }, {
+      "utf8": " asatv",
+      "tOffsetMs": 2979,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बढ़ते",
+      "tOffsetMs": 3760,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सत्संग",
+      "tOffsetMs": 4560,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 49310,
+    "dDurationMs": 2950,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 49320,
+    "dDurationMs": 7020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सुना",
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " satavvritti",
+      "tOffsetMs": 780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1620,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 2280,
+      "acAsrConf": 226
+    }, {
+      "utf8": " निर्णय",
+      "tOffsetMs": 2399,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करने",
+      "tOffsetMs": 2759,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 52250,
+    "dDurationMs": 4090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 52260,
+    "dDurationMs": 9260,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "लगा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " संकल्प",
+      "tOffsetMs": 619,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बनाने",
+      "tOffsetMs": 1619,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लगा",
+      "tOffsetMs": 1860,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 2220,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हम",
+      "tOffsetMs": 3119,
+      "acAsrConf": 226
+    }, {
+      "utf8": " dhamvas",
+      "tOffsetMs": 3240,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करें",
+      "tOffsetMs": 3840,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 56330,
+    "dDurationMs": 5190,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 56340,
+    "dDurationMs": 8180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "नाम",
+      "acAsrConf": 226
+    }, {
+      "utf8": " जप",
+      "tOffsetMs": 539,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करें",
+      "tOffsetMs": 960,
+      "acAsrConf": 226
+    }, {
+      "utf8": " प्रभु",
+      "tOffsetMs": 1080,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1680,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बने",
+      "tOffsetMs": 1859,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पर",
+      "tOffsetMs": 2300,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पूर्व",
+      "tOffsetMs": 3300,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 61510,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 61520,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sanskartiyan",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 68820,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 68830,
+    "dDurationMs": 3079,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[संगीत]"
+    } ]
+  }, {
+    "tStartMs": 92230,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 92240,
+    "dDurationMs": 5739,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "में",
+      "acAsrConf": 191
+    }, {
+      "utf8": " उतर",
+      "tOffsetMs": 1000,
+      "acAsrConf": 223
+    }, {
+      "utf8": " जाती",
+      "tOffsetMs": 1120,
+      "acAsrConf": 223
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1360,
+      "acAsrConf": 217
+    } ]
+  }, {
+    "tStartMs": 94370,
+    "dDurationMs": 3609,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 94380,
+    "dDurationMs": 6379,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "तो",
+      "acAsrConf": 226
+    }, {
+      "utf8": " अब",
+      "tOffsetMs": 480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जैसे",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हमारा",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " satsankalp",
+      "tOffsetMs": 1220,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बन",
+      "tOffsetMs": 2220,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रहा",
+      "tOffsetMs": 2400,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2599,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 97969,
+    "dDurationMs": 2790,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 97979,
+    "dDurationMs": 6901,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "उसमें",
+      "acAsrConf": 226
+    }, {
+      "utf8": " जो",
+      "tOffsetMs": 121,
+      "acAsrConf": 226
+    }, {
+      "utf8": " घबराहट",
+      "tOffsetMs": 361,
+      "acAsrConf": 226
+    }, {
+      "utf8": " होती",
+      "tOffsetMs": 901,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1081,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वह",
+      "tOffsetMs": 1140,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हमारी",
+      "tOffsetMs": 1741,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 1981,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2221,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 100749,
+    "dDurationMs": 4131,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 100759,
+    "dDurationMs": 7781,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "उसे",
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1241,
+      "acAsrConf": 226
+    }, {
+      "utf8": " उसे",
+      "tOffsetMs": 1421,
+      "acAsrConf": 226
+    }, {
+      "utf8": " असत",
+      "tOffsetMs": 1781,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अंग",
+      "tOffsetMs": 2320,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 2741,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2921,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जिसे",
+      "tOffsetMs": 3040,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नष्ट",
+      "tOffsetMs": 3641,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 104870,
+    "dDurationMs": 3670,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 104880,
+    "dDurationMs": 6020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "होना",
+      "acAsrConf": 226
+    }, {
+      "utf8": " पड़ेगा",
+      "tOffsetMs": 59,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 559,
+      "acAsrConf": 226
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 1559,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जो",
+      "tOffsetMs": 1680,
+      "acAsrConf": 226
+    }, {
+      "utf8": " शत",
+      "tOffsetMs": 1860,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2160,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वो",
+      "tOffsetMs": 2340,
+      "acAsrConf": 226
+    }, {
+      "utf8": " प्रकाशित",
+      "tOffsetMs": 3300,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 108530,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 108540,
+    "dDurationMs": 2360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "होता",
+      "acAsrConf": 226
+    }, {
+      "utf8": " जाएगा",
+      "tOffsetMs": 180,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 111850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 111860,
+    "dDurationMs": 7200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "और",
+      "acAsrConf": 226
+    }, {
+      "utf8": " नष्ट",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " होना",
+      "tOffsetMs": 1480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 1600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " चाहता",
+      "tOffsetMs": 1840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " इसलिए",
+      "tOffsetMs": 2520,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सत्संग",
+      "tOffsetMs": 3520,
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 4000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 116149,
+    "dDurationMs": 2911,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 116159,
+    "dDurationMs": 5521,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "satvriti",
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " निर्णय",
+      "tOffsetMs": 780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करने",
+      "tOffsetMs": 1201,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1320,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 1561,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तैयार",
+      "tOffsetMs": 1621,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1861,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 119050,
+    "dDurationMs": 2630,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 119060,
+    "dDurationMs": 4379,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चलने",
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 1239,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तैयार",
+      "tOffsetMs": 1360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 1540,
+      "acAsrConf": 226
+    }, {
+      "utf8": " क्योंकि",
+      "tOffsetMs": 1839,
+      "acAsrConf": 226
+    }, {
+      "utf8": " घबरा",
+      "tOffsetMs": 2019,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रही",
+      "tOffsetMs": 2440,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 121670,
+    "dDurationMs": 1769,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 121680,
+    "dDurationMs": 5340,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "है",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 123429,
+    "dDurationMs": 3591,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 123439,
+    "dDurationMs": 6540,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अपना",
+      "acAsrConf": 226
+    }, {
+      "utf8": " पक्ष",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रखना",
+      "tOffsetMs": 1360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " चाहिए",
+      "tOffsetMs": 1481,
+      "acAsrConf": 226
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1901,
+      "acAsrConf": 226
+    }, {
+      "utf8": " असद",
+      "tOffsetMs": 2500,
+      "acAsrConf": 226
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 3101,
+      "acAsrConf": 226
+    }, {
+      "utf8": " त्याग",
+      "tOffsetMs": 3280,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 3460,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 127010,
+    "dDurationMs": 2969,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 127020,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "देना",
+      "acAsrConf": 226
+    }, {
+      "utf8": " चाहिए",
+      "tOffsetMs": 180,
+      "acAsrConf": 226
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 419,
+      "acAsrConf": 226
+    }, {
+      "utf8": " यह",
+      "tOffsetMs": 1019,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 1260,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सकता",
+      "tOffsetMs": 1500,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1680,
+      "acAsrConf": 226
+    }, {
+      "utf8": " विवेक",
+      "tOffsetMs": 1860,
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2340,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 129969,
+    "dDurationMs": 2451,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 129979,
+    "dDurationMs": 5980,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "विवेक",
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " द्वारा",
+      "tOffsetMs": 1060,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1181,
+      "acAsrConf": 226
+    }, {
+      "utf8": " निर्णय",
+      "tOffsetMs": 1541,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लिया",
+      "tOffsetMs": 2021,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जा",
+      "tOffsetMs": 2081,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सकता",
+      "tOffsetMs": 2321,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 132410,
+    "dDurationMs": 3549,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 132420,
+    "dDurationMs": 7020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "है",
+      "acAsrConf": 226
+    }, {
+      "utf8": " अभी",
+      "tOffsetMs": 80,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आप",
+      "tOffsetMs": 1080,
+      "acAsrConf": 226
+    }, {
+      "utf8": " देख",
+      "tOffsetMs": 1380,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लीजिए",
+      "tOffsetMs": 1560,
+      "acAsrConf": 226
+    }, {
+      "utf8": " घबराने",
+      "tOffsetMs": 2120,
+      "acAsrConf": 226
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 3120,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 3300,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 3420,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 135949,
+    "dDurationMs": 3491,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 135959,
+    "dDurationMs": 8121,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "निर्भय",
+      "acAsrConf": 226
+    }, {
+      "utf8": " मार्ग",
+      "tOffsetMs": 661,
+      "acAsrConf": 226
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 841,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बड़ा",
+      "tOffsetMs": 1081,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भाई",
+      "tOffsetMs": 1261,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कैसा",
+      "tOffsetMs": 1681,
+      "acAsrConf": 226
+    }, {
+      "utf8": " इधर",
+      "tOffsetMs": 1941,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भाई",
+      "tOffsetMs": 2941,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 139430,
+    "dDurationMs": 4650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 139440,
+    "dDurationMs": 4640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "संसार",
+      "acAsrConf": 226
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 240,
+      "acAsrConf": 226
+    }, {
+      "utf8": " प्रभु",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मार्ग",
+      "tOffsetMs": 1080,
+      "acAsrConf": 226
+    }, {
+      "utf8": " इसमें",
+      "tOffsetMs": 1640,
+      "acAsrConf": 224
+    } ]
+  }, {
+    "tStartMs": 147369,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 147379,
+    "dDurationMs": 3241,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "डोल",
+      "acAsrConf": 204
+    }, {
+      "utf8": " रहा",
+      "tOffsetMs": 1000,
+      "acAsrConf": 204
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1121,
+      "acAsrConf": 204
+    } ]
+  }, {
+    "tStartMs": 152730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 152740,
+    "dDurationMs": 5359,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[संगीत]"
+    } ]
+  }, {
+    "tStartMs": 154910,
+    "dDurationMs": 3189,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 154920,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सबको",
+      "acAsrConf": 226
+    }, {
+      "utf8": " होती",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " क्योंकि",
+      "tOffsetMs": 1020,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सबके",
+      "tOffsetMs": 1800,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 2459,
+      "acAsrConf": 226
+    }, {
+      "utf8": " दुर्वासना",
+      "tOffsetMs": 2640,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 158089,
+    "dDurationMs": 2531,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 158099,
+    "dDurationMs": 4981,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मैं",
+      "acAsrConf": 226
+    }, {
+      "utf8": " सदा",
+      "tOffsetMs": 241,
+      "acAsrConf": 226
+    }, {
+      "utf8": " parikrarsen",
+      "tOffsetMs": 421,
+      "acAsrConf": 226
+    }, {
+      "utf8": " थी",
+      "tOffsetMs": 1140,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अब",
+      "tOffsetMs": 1261,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 2041,
+      "acAsrConf": 226
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 2220,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जो",
+      "tOffsetMs": 2401,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 160610,
+    "dDurationMs": 2470,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 160620,
+    "dDurationMs": 6259,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "खुराक",
+      "acAsrConf": 226
+    }, {
+      "utf8": " मिल",
+      "tOffsetMs": 420,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रही",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " थी",
+      "tOffsetMs": 780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अनंत",
+      "tOffsetMs": 899,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जन्मों",
+      "tOffsetMs": 1380,
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1740,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वह",
+      "tOffsetMs": 1860,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जीवित",
+      "tOffsetMs": 2100,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 163070,
+    "dDurationMs": 3809,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 163080,
+    "dDurationMs": 7739,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "था",
+      "acAsrConf": 226
+    }, {
+      "utf8": " अब",
+      "tOffsetMs": 120,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वो",
+      "tOffsetMs": 1019,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मरेगा",
+      "tOffsetMs": 1140,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मरना",
+      "tOffsetMs": 1820,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कहां",
+      "tOffsetMs": 2820,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 3060,
+      "acAsrConf": 226
+    }, {
+      "utf8": " चाहता",
+      "tOffsetMs": 3180,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 3420,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 166869,
+    "dDurationMs": 3950,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 166879,
+    "dDurationMs": 7841,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मैन",
+      "acAsrConf": 226
+    }, {
+      "utf8": " मरना",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 1301,
+      "acAsrConf": 226
+    }, {
+      "utf8": " चाहता",
+      "tOffsetMs": 1481,
+      "acAsrConf": 226
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1661,
+      "acAsrConf": 226
+    }, {
+      "utf8": " satvriti",
+      "tOffsetMs": 2220,
+      "acAsrConf": 226
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 3220,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 3521,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 170809,
+    "dDurationMs": 3911,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 170819,
+    "dDurationMs": 6721,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "को",
+      "acAsrConf": 226
+    }, {
+      "utf8": " मारा",
+      "tOffsetMs": 181,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जाता",
+      "tOffsetMs": 420,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 601,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मानो",
+      "tOffsetMs": 1161,
+      "acAsrConf": 226
+    }, {
+      "utf8": " imarthar",
+      "tOffsetMs": 2161,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 3121,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वृंदावन",
+      "tOffsetMs": 3541,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 174710,
+    "dDurationMs": 2830,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 174720,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "में",
+      "acAsrConf": 226
+    }, {
+      "utf8": " गजमन",
+      "tOffsetMs": 299,
+      "acAsrConf": 188
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 960,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मारना",
+      "tOffsetMs": 1200,
+      "acAsrConf": 221
+    }, {
+      "utf8": " पड़ेगा",
+      "tOffsetMs": 1500,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 177530,
+    "dDurationMs": 2670,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 177540,
+    "dDurationMs": 5640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अब",
+      "acAsrConf": 226
+    }, {
+      "utf8": " इसके",
+      "tOffsetMs": 479,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 720,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 900,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तैयारी",
+      "tOffsetMs": 1140,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करनी",
+      "tOffsetMs": 1260,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पड़ेगी",
+      "tOffsetMs": 1620,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ना",
+      "tOffsetMs": 1800,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 180190,
+    "dDurationMs": 2990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 180200,
+    "dDurationMs": 5980,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "आर्मी",
+      "acAsrConf": 226
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भारती",
+      "tOffsetMs": 1179,
+      "acAsrConf": 226
+    }, {
+      "utf8": " होना",
+      "tOffsetMs": 1420,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " गोली",
+      "tOffsetMs": 1960,
+      "acAsrConf": 226
+    }, {
+      "utf8": " खाने",
+      "tOffsetMs": 2319,
+      "acAsrConf": 226
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 2619,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 2800,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 183170,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 183180,
+    "dDurationMs": 5419,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "हिम्मत",
+      "acAsrConf": 226
+    }, {
+      "utf8": " रखनी",
+      "tOffsetMs": 419,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पड़ेगी",
+      "tOffsetMs": 960,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अगर",
+      "tOffsetMs": 1339,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वहां",
+      "tOffsetMs": 2339,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सरकारी",
+      "tOffsetMs": 2699,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 186170,
+    "dDurationMs": 2429,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 186180,
+    "dDurationMs": 5699,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सुविधाएं",
+      "acAsrConf": 226
+    }, {
+      "utf8": " मिलती",
+      "tOffsetMs": 779,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 900,
+      "acAsrConf": 226
+    }, {
+      "utf8": " यह",
+      "tOffsetMs": 1260,
+      "acAsrConf": 226
+    }, {
+      "utf8": " असुविधा",
+      "tOffsetMs": 1559,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 2100,
+      "acAsrConf": 226
+    }, {
+      "utf8": " होती",
+      "tOffsetMs": 2160,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2339,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 188589,
+    "dDurationMs": 3290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 188599,
+    "dDurationMs": 6601,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कभी",
+      "acAsrConf": 226
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " किसी",
+      "tOffsetMs": 1241,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1541,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कहीं",
+      "tOffsetMs": 1901,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 2441,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भेजा",
+      "tOffsetMs": 2621,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जा",
+      "tOffsetMs": 2860,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सकता",
+      "tOffsetMs": 3041,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 3220,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 191869,
+    "dDurationMs": 3331,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 191879,
+    "dDurationMs": 3321,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कुछ",
+      "acAsrConf": 226
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 961,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सकता",
+      "tOffsetMs": 1140,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1261,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 200649,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 200659,
+    "dDurationMs": 4321,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "यार",
+      "acAsrConf": 187
+    }, {
+      "utf8": " देश",
+      "tOffsetMs": 1000,
+      "acAsrConf": 189
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1300,
+      "acAsrConf": 189
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 1541,
+      "acAsrConf": 189
+    }, {
+      "utf8": " गोली",
+      "tOffsetMs": 1601,
+      "acAsrConf": 189
+    }, {
+      "utf8": " खाएंगे",
+      "tOffsetMs": 1901,
+      "acAsrConf": 189
+    }, {
+      "utf8": " क्या",
+      "tOffsetMs": 2201,
+      "acAsrConf": 190
+    } ]
+  }, {
+    "tStartMs": 206750,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 206760,
+    "dDurationMs": 3680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अरे",
+      "acAsrConf": 200
+    }, {
+      "utf8": " भागवत",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पार्षद",
+      "tOffsetMs": 839,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पद",
+      "tOffsetMs": 1320,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1559,
+      "acAsrConf": 218
+    } ]
+  }, {
+    "tStartMs": 213610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 213620,
+    "dDurationMs": 4020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "एक",
+      "acAsrConf": 226
+    }, {
+      "utf8": " बार",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तुम",
+      "tOffsetMs": 1119,
+      "acAsrConf": 190
+    }, {
+      "utf8": " मरना",
+      "tOffsetMs": 1360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1839,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 218830,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 218840,
+    "dDurationMs": 4140,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "इसमें",
+      "acAsrConf": 226
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " स्वीकार",
+      "tOffsetMs": 1240,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करना",
+      "tOffsetMs": 1600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " होता",
+      "tOffsetMs": 1780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2020,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 233089,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 233099,
+    "dDurationMs": 6441,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कौन",
+      "acAsrConf": 188
+    }, {
+      "utf8": " भोजन",
+      "tOffsetMs": 901,
+      "acAsrConf": 187
+    }, {
+      "utf8": " देगा",
+      "tOffsetMs": 1200,
+      "acAsrConf": 185
+    } ]
+  }, {
+    "tStartMs": 235670,
+    "dDurationMs": 3870,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 235680,
+    "dDurationMs": 3860,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कौन",
+      "acAsrConf": 226
+    }, {
+      "utf8": " रखेगा",
+      "tOffsetMs": 720,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कहां",
+      "tOffsetMs": 1260,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रखे",
+      "tOffsetMs": 1559,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 239649,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 239659,
+    "dDurationMs": 5041,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "वही",
+      "acAsrConf": 226
+    }, {
+      "utf8": " भूख",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लगी",
+      "tOffsetMs": 1300,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1541,
+      "acAsrConf": 189
+    }, {
+      "utf8": " अब",
+      "tOffsetMs": 1841,
+      "acAsrConf": 222
+    }, {
+      "utf8": " कौन",
+      "tOffsetMs": 1961,
+      "acAsrConf": 226
+    }, {
+      "utf8": " देगा",
+      "tOffsetMs": 2080,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बच्चे",
+      "tOffsetMs": 2201,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 2561,
+      "acAsrConf": 214
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2800,
+      "acAsrConf": 226
+    }, {
+      "utf8": " द",
+      "tOffsetMs": 2921,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 242990,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 243000,
+    "dDurationMs": 5459,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[संगीत]"
+    } ]
+  }, {
+    "tStartMs": 244690,
+    "dDurationMs": 3769,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 244700,
+    "dDurationMs": 6759,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अब",
+      "acAsrConf": 184
+    }, {
+      "utf8": " वापस",
+      "tOffsetMs": 1000,
+      "acAsrConf": 224
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 1179,
+      "acAsrConf": 224
+    }, {
+      "utf8": " चलेंगे",
+      "tOffsetMs": 1480,
+      "acAsrConf": 223
+    }, {
+      "utf8": " भगवान",
+      "tOffsetMs": 1780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जैसा",
+      "tOffsetMs": 2259,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 248449,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 248459,
+    "dDurationMs": 6541,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "घबरा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " गए",
+      "tOffsetMs": 780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1021,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अभी",
+      "tOffsetMs": 1200,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1381,
+      "acAsrConf": 226
+    }, {
+      "utf8": " थोड़े",
+      "tOffsetMs": 1500,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 2221,
+      "acAsrConf": 226
+    }, {
+      "utf8": " यात्रा",
+      "tOffsetMs": 2401,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 2640,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2941,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 251449,
+    "dDurationMs": 3551,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 251459,
+    "dDurationMs": 5840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "और",
+      "acAsrConf": 226
+    }, {
+      "utf8": " मान्य",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " साथ",
+      "tOffsetMs": 1441,
+      "acAsrConf": 226
+    }, {
+      "utf8": " छोड़",
+      "tOffsetMs": 1560,
+      "acAsrConf": 226
+    }, {
+      "utf8": " दी",
+      "tOffsetMs": 1741,
+      "acAsrConf": 226
+    }, {
+      "utf8": " छोड़",
+      "tOffsetMs": 1920,
+      "acAsrConf": 226
+    }, {
+      "utf8": " दिया",
+      "tOffsetMs": 2101,
+      "acAsrConf": 226
+    }, {
+      "utf8": " था",
+      "tOffsetMs": 2280,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सर",
+      "tOffsetMs": 2401,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कौन",
+      "tOffsetMs": 2541,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 254990,
+    "dDurationMs": 2309,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 255000,
+    "dDurationMs": 4880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "भोजन",
+      "acAsrConf": 226
+    }, {
+      "utf8": " देगा",
+      "tOffsetMs": 239,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कहां",
+      "tOffsetMs": 480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रहोगे",
+      "tOffsetMs": 1079,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 257289,
+    "dDurationMs": 2591,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 257299,
+    "dDurationMs": 6881,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "घबरा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भाई",
+      "tOffsetMs": 1180,
+      "acAsrConf": 226
+    }, {
+      "utf8": " उसी",
+      "tOffsetMs": 1361,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1601,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बाल",
+      "tOffsetMs": 1780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1900,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2021,
+      "acAsrConf": 226
+    }, {
+      "utf8": " निकले",
+      "tOffsetMs": 2201,
+      "acAsrConf": 226
+    }, {
+      "utf8": " द",
+      "tOffsetMs": 2321,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 259870,
+    "dDurationMs": 4310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 259880,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "घबरा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " गए",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रे",
+      "tOffsetMs": 1180,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ये",
+      "tOffsetMs": 1479,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2199,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हमारा",
+      "tOffsetMs": 2319,
+      "acAsrConf": 226
+    }, {
+      "utf8": " साथी",
+      "tOffsetMs": 2500,
+      "acAsrConf": 226
+    }, {
+      "utf8": " देना",
+      "tOffsetMs": 3460,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बंद",
+      "tOffsetMs": 3759,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 4000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 264170,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 264180,
+    "dDurationMs": 3019,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "देगा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " आप",
+      "tOffsetMs": 120,
+      "acAsrConf": 226
+    }, {
+      "utf8": " क्या",
+      "tOffsetMs": 360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " होगा",
+      "tOffsetMs": 480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अगर",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ये",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बार-बार",
+      "tOffsetMs": 1019,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ऐसे",
+      "tOffsetMs": 1200,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 265670,
+    "dDurationMs": 1529,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 265680,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "प्रश्न",
+      "acAsrConf": 226
+    }, {
+      "utf8": " करेंगे",
+      "tOffsetMs": 239,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हम",
+      "tOffsetMs": 720,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 900,
+      "acAsrConf": 226
+    }, {
+      "utf8": " टूट",
+      "tOffsetMs": 1019,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जाएंगे",
+      "tOffsetMs": 1140,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 267189,
+    "dDurationMs": 2891,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 267199,
+    "dDurationMs": 7241,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "क्योंकि",
+      "acAsrConf": 226
+    }, {
+      "utf8": " पुरी",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ए",
+      "tOffsetMs": 1361,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सकती",
+      "tOffsetMs": 1720,
+      "acAsrConf": 226
+    }, {
+      "utf8": " उसी",
+      "tOffsetMs": 1841,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2081,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ऊपर",
+      "tOffsetMs": 2261,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2381,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अभी",
+      "tOffsetMs": 2560,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 270070,
+    "dDurationMs": 4370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 270080,
+    "dDurationMs": 6760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "गाइड",
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वही",
+      "tOffsetMs": 1119,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 1300,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रहा",
+      "tOffsetMs": 1480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आगे",
+      "tOffsetMs": 1920,
+      "acAsrConf": 226
+    }, {
+      "utf8": " चलकर",
+      "tOffsetMs": 2920,
+      "acAsrConf": 226
+    }, {
+      "utf8": " फिर",
+      "tOffsetMs": 3339,
+      "acAsrConf": 226
+    }, {
+      "utf8": " समझ",
+      "tOffsetMs": 3640,
+      "acAsrConf": 209
+    } ]
+  }, {
+    "tStartMs": 274430,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 274440,
+    "dDurationMs": 4819,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पता",
+      "acAsrConf": 226
+    }, {
+      "utf8": " था",
+      "tOffsetMs": 180,
+      "acAsrConf": 219
+    }, {
+      "utf8": " उसको",
+      "tOffsetMs": 479,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अपने",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " गाइड",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1140,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लेता",
+      "tOffsetMs": 1380,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1500,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पहले",
+      "tOffsetMs": 1620,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 276830,
+    "dDurationMs": 2429,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 276840,
+    "dDurationMs": 6540,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "तो",
+      "acAsrConf": 226
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 240,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जीव",
+      "tOffsetMs": 419,
+      "acAsrConf": 226
+    }, {
+      "utf8": " उसी",
+      "tOffsetMs": 600,
+      "acAsrConf": 206
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " गाइड",
+      "tOffsetMs": 900,
+      "acAsrConf": 210
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 1079,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रहता",
+      "tOffsetMs": 1260,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1380,
+      "acAsrConf": 219
+    } ]
+  }, {
+    "tStartMs": 279249,
+    "dDurationMs": 4131,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 279259,
+    "dDurationMs": 6641,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "घबरा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " गए",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " एकदम",
+      "tOffsetMs": 1181,
+      "acAsrConf": 189
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2081,
+      "acAsrConf": 189
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 2440,
+      "acAsrConf": 189
+    }, {
+      "utf8": " भगवान",
+      "tOffsetMs": 2561,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सबका",
+      "tOffsetMs": 2861,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भरण",
+      "tOffsetMs": 3521,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पोषण",
+      "tOffsetMs": 3880,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 283370,
+    "dDurationMs": 2530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 283380,
+    "dDurationMs": 4860,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "करते",
+      "acAsrConf": 226
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 180,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भगवान",
+      "tOffsetMs": 319,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1319,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 1740,
+      "acAsrConf": 226
+    }, {
+      "utf8": " चल",
+      "tOffsetMs": 1920,
+      "acAsrConf": 219
+    }, {
+      "utf8": " रहे",
+      "tOffsetMs": 2099,
+      "acAsrConf": 219
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 2280,
+      "acAsrConf": 219
+    }, {
+      "utf8": " वही",
+      "tOffsetMs": 2340,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 285890,
+    "dDurationMs": 2350,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 285900,
+    "dDurationMs": 4680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "देखेंगे",
+      "acAsrConf": 226
+    }, {
+      "utf8": " वही",
+      "tOffsetMs": 299,
+      "acAsrConf": 226
+    }, {
+      "utf8": " संभालेंगे",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 288230,
+    "dDurationMs": 2350,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 288240,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "घबराहट",
+      "acAsrConf": 226
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 899,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पैदा",
+      "tOffsetMs": 959,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 1080,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अच्छे-अच्छे",
+      "tOffsetMs": 1380,
+      "acAsrConf": 196
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 1620,
+      "acAsrConf": 226
+    }, {
+      "utf8": " घबराहट",
+      "tOffsetMs": 1980,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 290570,
+    "dDurationMs": 2670,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 290580,
+    "dDurationMs": 6300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पैदा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " करवा",
+      "tOffsetMs": 119,
+      "acAsrConf": 226
+    }, {
+      "utf8": " देता",
+      "tOffsetMs": 420,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 293230,
+    "dDurationMs": 3650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 293240,
+    "dDurationMs": 7959,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जिसने",
+      "acAsrConf": 206
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 1120,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मार",
+      "tOffsetMs": 1360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लिया",
+      "tOffsetMs": 1540,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वही",
+      "tOffsetMs": 1720,
+      "acAsrConf": 226
+    }, {
+      "utf8": " महात्मा",
+      "tOffsetMs": 2019,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2320,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 296870,
+    "dDurationMs": 4329,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 296880,
+    "dDurationMs": 7259,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "और",
+      "acAsrConf": 226
+    }, {
+      "utf8": " जिसने",
+      "tOffsetMs": 480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 1020,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 1980,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अधीन",
+      "tOffsetMs": 2180,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आचरण",
+      "tOffsetMs": 3180,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 3539,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वही",
+      "tOffsetMs": 3840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " दूर",
+      "tOffsetMs": 4080,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 301189,
+    "dDurationMs": 2950,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 301199,
+    "dDurationMs": 5161,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "आत्मा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 121,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जाता",
+      "tOffsetMs": 361,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है वसंत",
+      "tOffsetMs": 481,
+      "acAsrConf": 226
+    }, {
+      "utf8": " यही",
+      "tOffsetMs": 1081,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1381,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 1440,
+      "acAsrConf": 226
+    }, {
+      "utf8": " के",
+      "tOffsetMs": 2401,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अधीन",
+      "tOffsetMs": 2641,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 304129,
+    "dDurationMs": 2231,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 304139,
+    "dDurationMs": 5581,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "आचरण",
+      "acAsrConf": 226
+    }, {
+      "utf8": " करने",
+      "tOffsetMs": 361,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वाला",
+      "tOffsetMs": 541,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " दुरात्मा",
+      "tOffsetMs": 1141,
+      "acAsrConf": 208
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 1681,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जाता",
+      "tOffsetMs": 1801,
+      "acAsrConf": 226
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 1921,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 306350,
+    "dDurationMs": 3370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 306360,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मैन",
+      "acAsrConf": 226
+    }, {
+      "utf8": " को",
+      "tOffsetMs": 300,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अधीन",
+      "tOffsetMs": 540,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करके",
+      "tOffsetMs": 839,
+      "acAsrConf": 226
+    }, {
+      "utf8": " चलने",
+      "tOffsetMs": 1460,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वाला",
+      "tOffsetMs": 2460,
+      "acAsrConf": 226
+    }, {
+      "utf8": " महात्मा",
+      "tOffsetMs": 2700,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 3059,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 309710,
+    "dDurationMs": 750,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 309720,
+    "dDurationMs": 6240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जाता",
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 120,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 310450,
+    "dDurationMs": 5510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 310460,
+    "dDurationMs": 9940,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "मैन",
+      "acAsrConf": 226
+    }, {
+      "utf8": " बहुत",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " विचित्र",
+      "tOffsetMs": 1299,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1900,
+      "acAsrConf": 226
+    }, {
+      "utf8": " यह",
+      "tOffsetMs": 2580,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जानता",
+      "tOffsetMs": 3959,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 4959,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 5140,
+      "acAsrConf": 185
+    }, {
+      "utf8": " इधर",
+      "tOffsetMs": 5320,
+      "acAsrConf": 185
+    } ]
+  }, {
+    "tStartMs": 315950,
+    "dDurationMs": 4450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 315960,
+    "dDurationMs": 7560,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "चले",
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 239,
+      "acAsrConf": 226
+    }, {
+      "utf8": " विषय",
+      "tOffsetMs": 420,
+      "acAsrConf": 220
+    }, {
+      "utf8": " मिलेगा",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 900,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1459,
+      "acAsrConf": 226
+    }, {
+      "utf8": " घबराऊंगा",
+      "tOffsetMs": 2459,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 320390,
+    "dDurationMs": 3130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 320400,
+    "dDurationMs": 6480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कैसे",
+      "acAsrConf": 226
+    }, {
+      "utf8": " रोएंगे",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कैसे",
+      "tOffsetMs": 960,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जिएंगे",
+      "tOffsetMs": 1320,
+      "acAsrConf": 226
+    }, {
+      "utf8": " क्या",
+      "tOffsetMs": 1799,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 2100,
+      "acAsrConf": 226
+    }, {
+      "utf8": " इतने",
+      "tOffsetMs": 2460,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 323510,
+    "dDurationMs": 3370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 323520,
+    "dDurationMs": 5940,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "प्रश्न",
+      "acAsrConf": 226
+    }, {
+      "utf8": " खड़े",
+      "tOffsetMs": 360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " देगा",
+      "tOffsetMs": 899,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1019,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अगर",
+      "tOffsetMs": 1280,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हिम्मत",
+      "tOffsetMs": 2280,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कसके",
+      "tOffsetMs": 2640,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 326870,
+    "dDurationMs": 2590,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 326880,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "है",
+      "acAsrConf": 226
+    }, {
+      "utf8": " तेरी",
+      "tOffsetMs": 120,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बात",
+      "tOffsetMs": 720,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 900,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मणि",
+      "tOffsetMs": 1140,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भगवान",
+      "tOffsetMs": 1560,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1860,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ना",
+      "tOffsetMs": 2159,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सब",
+      "tOffsetMs": 2220,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 329450,
+    "dDurationMs": 2350,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 329460,
+    "dDurationMs": 4079,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कुछ",
+      "acAsrConf": 226
+    }, {
+      "utf8": " उन्होंने",
+      "tOffsetMs": 120,
+      "acAsrConf": 226
+    }, {
+      "utf8": " एक",
+      "tOffsetMs": 360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सेकंड",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " में",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रचा",
+      "tOffsetMs": 1079,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1320,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तेरे",
+      "tOffsetMs": 1340,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 331790,
+    "dDurationMs": 1749,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 331800,
+    "dDurationMs": 3660,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "लिए",
+      "acAsrConf": 226
+    }, {
+      "utf8": " हर",
+      "tOffsetMs": 179,
+      "acAsrConf": 226
+    }, {
+      "utf8": " व्यवस्था",
+      "tOffsetMs": 360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " देंगे",
+      "tOffsetMs": 899,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तू",
+      "tOffsetMs": 1020,
+      "acAsrConf": 188
+    }, {
+      "utf8": " परेशान",
+      "tOffsetMs": 1260,
+      "acAsrConf": 226
+    }, {
+      "utf8": " क्यों",
+      "tOffsetMs": 1500,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 333529,
+    "dDurationMs": 1931,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 333539,
+    "dDurationMs": 4741,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "हो",
+      "acAsrConf": 198
+    } ]
+  }, {
+    "tStartMs": 335450,
+    "dDurationMs": 2830,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 335460,
+    "dDurationMs": 5760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "धीरे-धीरे",
+      "acAsrConf": 226
+    }, {
+      "utf8": " जैसे",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जैसे",
+      "tOffsetMs": 1079,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आपका",
+      "tOffsetMs": 1320,
+      "acAsrConf": 226
+    }, {
+      "utf8": " विश्वास",
+      "tOffsetMs": 1980,
+      "acAsrConf": 226
+    }, {
+      "utf8": " दृढ़",
+      "tOffsetMs": 2280,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 338270,
+    "dDurationMs": 2950,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 338280,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "होता",
+      "acAsrConf": 226
+    }, {
+      "utf8": " जाएगा",
+      "tOffsetMs": 120,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वैसे-वैसे",
+      "tOffsetMs": 680,
+      "acAsrConf": 225
+    }, {
+      "utf8": " घबराहट",
+      "tOffsetMs": 1680,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अरे",
+      "tOffsetMs": 1979,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तुम्हारी",
+      "tOffsetMs": 2639,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 341210,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 341220,
+    "dDurationMs": 5220,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "बात",
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 539,
+      "acAsrConf": 226
+    }, {
+      "utf8": " दूसरों",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 960,
+      "acAsrConf": 226
+    }, {
+      "utf8": " घबराहट",
+      "tOffsetMs": 1140,
+      "acAsrConf": 226
+    }, {
+      "utf8": " खत्म",
+      "tOffsetMs": 1560,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 1680,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जाएगी",
+      "tOffsetMs": 1919,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 343570,
+    "dDurationMs": 2870,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 343580,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "वैसा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 1119,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जाएगा",
+      "tOffsetMs": 1300,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वही",
+      "tOffsetMs": 1480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैन",
+      "tOffsetMs": 1959,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 2260,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भगवान",
+      "tOffsetMs": 2380,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बन",
+      "tOffsetMs": 2500,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 346430,
+    "dDurationMs": 2950,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 346440,
+    "dDurationMs": 4880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जाता",
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 180,
+      "acAsrConf": 226
+    }, {
+      "utf8": " क्योंकि",
+      "tOffsetMs": 360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " इंद्र",
+      "tOffsetMs": 599,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मनुष्य",
+      "tOffsetMs": 1140,
+      "acAsrConf": 226
+    }, {
+      "utf8": " शुरू",
+      "tOffsetMs": 1819,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 2819,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 349370,
+    "dDurationMs": 1950,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 349380,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "जाता",
+      "acAsrConf": 211
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 120,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 351310,
+    "dDurationMs": 3370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 351320,
+    "dDurationMs": 3360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "शिव",
+      "acAsrConf": 226
+    }, {
+      "utf8": " गोपाल",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जी",
+      "tOffsetMs": 1180,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 357070,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 357080,
+    "dDurationMs": 5679,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कोटि-कोटि",
+      "acAsrConf": 226
+    }, {
+      "utf8": " प्रणाम",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " गुरुदेव",
+      "tOffsetMs": 1200,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मैं",
+      "tOffsetMs": 2200,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पूजा",
+      "tOffsetMs": 2619,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करते",
+      "tOffsetMs": 2800,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 360230,
+    "dDurationMs": 2529,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 360240,
+    "dDurationMs": 6140,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "समय",
+      "acAsrConf": 226
+    }, {
+      "utf8": " बार-बार",
+      "tOffsetMs": 239,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आपसे",
+      "tOffsetMs": 720,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पूछता",
+      "tOffsetMs": 1200,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रहता",
+      "tOffsetMs": 1560,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हूं",
+      "tOffsetMs": 1739,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ठीक",
+      "tOffsetMs": 1799,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 2340,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 362749,
+    "dDurationMs": 3631,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 362759,
+    "dDurationMs": 3621,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "रहा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " हूं",
+      "tOffsetMs": 121,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ना",
+      "tOffsetMs": 181,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ठीक",
+      "tOffsetMs": 301,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 961,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रहा",
+      "tOffsetMs": 1081,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हूं ना",
+      "tOffsetMs": 1201,
+      "acAsrConf": 226
+    }, {
+      "utf8": " गुरुदेव",
+      "tOffsetMs": 1321,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 367270,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 367280,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "सोचता",
+      "acAsrConf": 226
+    }, {
+      "utf8": " हूं गुरु",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जी",
+      "tOffsetMs": 1359,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सोचते",
+      "tOffsetMs": 1419,
+      "acAsrConf": 226
+    }, {
+      "utf8": " होंगे",
+      "tOffsetMs": 2139,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 2259,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बार-बार",
+      "tOffsetMs": 2620,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 370129,
+    "dDurationMs": 3151,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 370139,
+    "dDurationMs": 3141,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "परेशान",
+      "acAsrConf": 226
+    }, {
+      "utf8": " करता",
+      "tOffsetMs": 421,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 721,
+      "acAsrConf": 226
+    }, {
+      "utf8": " गुरुजी",
+      "tOffsetMs": 900,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 374350,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 374360,
+    "dDurationMs": 7179,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कर",
+      "acAsrConf": 191
+    }, {
+      "utf8": " रहे",
+      "tOffsetMs": 1000,
+      "acAsrConf": 193
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 1119,
+      "acAsrConf": 193
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1240,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 1600,
+      "acAsrConf": 223
+    }, {
+      "utf8": " ऐसा",
+      "tOffsetMs": 1899,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मत",
+      "tOffsetMs": 2380,
+      "acAsrConf": 226
+    }, {
+      "utf8": " सोचो",
+      "tOffsetMs": 2619,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 378590,
+    "dDurationMs": 2949,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 378600,
+    "dDurationMs": 4260,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "क्योंकि",
+      "acAsrConf": 226
+    }, {
+      "utf8": " ठीक",
+      "tOffsetMs": 480,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करवा",
+      "tOffsetMs": 780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लो",
+      "tOffsetMs": 1200,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जो",
+      "tOffsetMs": 1439,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करवाना",
+      "tOffsetMs": 1680,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2039,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हम",
+      "tOffsetMs": 2099,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कहे",
+      "tOffsetMs": 2700,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 381529,
+    "dDurationMs": 1331,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 381539,
+    "dDurationMs": 6141,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "को",
+      "acAsrConf": 226
+    }, {
+      "utf8": " सोचेंगे",
+      "tOffsetMs": 61,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ठीक",
+      "tOffsetMs": 421,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कर",
+      "tOffsetMs": 600,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रहे",
+      "tOffsetMs": 841,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 901,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 961,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 1021,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हम",
+      "tOffsetMs": 1141,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 382850,
+    "dDurationMs": 4830,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 382860,
+    "dDurationMs": 4820,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "क्यों",
+      "acAsrConf": 226
+    }, {
+      "utf8": " करता",
+      "tOffsetMs": 119,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बने",
+      "tOffsetMs": 360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आप",
+      "tOffsetMs": 619,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कृपा",
+      "tOffsetMs": 1619,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करके",
+      "tOffsetMs": 1860,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करवा",
+      "tOffsetMs": 2100,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रहे",
+      "tOffsetMs": 2520,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 2700,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 388249,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 388259,
+    "dDurationMs": 6361,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "हम",
+      "acAsrConf": 226
+    }, {
+      "utf8": " जिम्मेवार",
+      "tOffsetMs": 541,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 961,
+      "acAsrConf": 226
+    }, {
+      "utf8": " इसके",
+      "tOffsetMs": 1081,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हम",
+      "tOffsetMs": 1641,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2641,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आप",
+      "tOffsetMs": 2761,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कहते",
+      "tOffsetMs": 3060,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जब",
+      "tOffsetMs": 3121,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 392210,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 392220,
+    "dDurationMs": 4860,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "अगर",
+      "acAsrConf": 226
+    }, {
+      "utf8": " इतनी",
+      "tOffsetMs": 180,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वृद्धि",
+      "tOffsetMs": 419,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1020,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हम",
+      "tOffsetMs": 1680,
+      "acAsrConf": 226
+    }, {
+      "utf8": " गुरुदेव",
+      "tOffsetMs": 1860,
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 2039,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 394610,
+    "dDurationMs": 2470,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 394620,
+    "dDurationMs": 6500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पूछते",
+      "acAsrConf": 226
+    }, {
+      "utf8": " रहते",
+      "tOffsetMs": 359,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हैं",
+      "tOffsetMs": 540,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पूछने",
+      "tOffsetMs": 1320,
+      "acAsrConf": 226
+    }, {
+      "utf8": " की",
+      "tOffsetMs": 1799,
+      "acAsrConf": 226
+    }, {
+      "utf8": " भी",
+      "tOffsetMs": 1980,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अब",
+      "tOffsetMs": 2100,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जरूरत",
+      "tOffsetMs": 2280,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 397070,
+    "dDurationMs": 4050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 397080,
+    "dDurationMs": 7040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "नहीं",
+      "acAsrConf": 226
+    }, {
+      "utf8": " तुम्हें",
+      "tOffsetMs": 619,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जो",
+      "tOffsetMs": 1619,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पसंद",
+      "tOffsetMs": 2100,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 2399,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करवा",
+      "tOffsetMs": 2760,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लेना",
+      "tOffsetMs": 3000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 401110,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 401120,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "पसंद",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 406930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 406940,
+    "dDurationMs": 6900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "है",
+      "acAsrConf": 226
+    }, {
+      "utf8": " खत्म",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " खेल",
+      "tOffsetMs": 1479,
+      "acAsrConf": 226
+    }, {
+      "utf8": " अच्छा",
+      "tOffsetMs": 1660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " विपत्ति",
+      "tOffsetMs": 2319,
+      "acAsrConf": 225
+    }, {
+      "utf8": " और",
+      "tOffsetMs": 3039,
+      "acAsrConf": 226
+    }, {
+      "utf8": " संपत्ति",
+      "tOffsetMs": 3160,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 410950,
+    "dDurationMs": 2890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 410960,
+    "dDurationMs": 5380,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "दोनों",
+      "acAsrConf": 226
+    }, {
+      "utf8": " से",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हमारा",
+      "tOffsetMs": 1239,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 1420,
+      "acAsrConf": 226
+    }, {
+      "utf8": " संबंध",
+      "tOffsetMs": 1720,
+      "acAsrConf": 226
+    }, {
+      "utf8": " नहीं",
+      "tOffsetMs": 1959,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2140,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आपसे",
+      "tOffsetMs": 2440,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 413830,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 413840,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "विपत्ति",
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 1120,
+      "acAsrConf": 226
+    }, {
+      "utf8": " संपत्ति",
+      "tOffsetMs": 1240,
+      "acAsrConf": 226
+    }, {
+      "utf8": " संपत्ति",
+      "tOffsetMs": 1780,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 2199,
+      "acAsrConf": 226
+    }, {
+      "utf8": " तो",
+      "tOffsetMs": 2380,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 416330,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 416340,
+    "dDurationMs": 4919,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "संपत्ति",
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 359,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हमारे",
+      "tOffsetMs": 479,
+      "acAsrConf": 226
+    }, {
+      "utf8": " लिए",
+      "tOffsetMs": 1380,
+      "acAsrConf": 226
+    }, {
+      "utf8": " विपत्ति",
+      "tOffsetMs": 1560,
+      "acAsrConf": 226
+    }, {
+      "utf8": " विपत्ति",
+      "tOffsetMs": 2040,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 418730,
+    "dDurationMs": 2529,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 418740,
+    "dDurationMs": 3860,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "नहीं",
+      "acAsrConf": 226
+    }, {
+      "utf8": " क्योंकि",
+      "tOffsetMs": 120,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 360,
+      "acAsrConf": 226
+    }, {
+      "utf8": " गुरुदेव",
+      "tOffsetMs": 899,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ही",
+      "tOffsetMs": 1019,
+      "acAsrConf": 226
+    }, {
+      "utf8": " प्रभु",
+      "tOffsetMs": 1560,
+      "acAsrConf": 226
+    }, {
+      "utf8": " वो",
+      "tOffsetMs": 1679,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आपके",
+      "tOffsetMs": 2399,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 421249,
+    "dDurationMs": 1351,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 421259,
+    "dDurationMs": 4861,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "विधानसभा",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 422590,
+    "dDurationMs": 3530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 422600,
+    "dDurationMs": 6520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "को",
+      "acAsrConf": 226
+    }, {
+      "utf8": " पवित्र",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    }, {
+      "utf8": " करने",
+      "tOffsetMs": 1420,
+      "acAsrConf": 226
+    }, {
+      "utf8": " आए",
+      "tOffsetMs": 1659,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जो",
+      "tOffsetMs": 1840,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हमारा",
+      "tOffsetMs": 2020,
+      "acAsrConf": 226
+    }, {
+      "utf8": " पीछे",
+      "tOffsetMs": 2200,
+      "acAsrConf": 226
+    }, {
+      "utf8": " का",
+      "tOffsetMs": 2920,
+      "acAsrConf": 226
+    }, {
+      "utf8": " बिगड़",
+      "tOffsetMs": 3219,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 426110,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 426120,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "गया",
+      "acAsrConf": 226
+    }, {
+      "utf8": " था",
+      "tOffsetMs": 60,
+      "acAsrConf": 226
+    }, {
+      "utf8": " इसलिए",
+      "tOffsetMs": 180,
+      "acAsrConf": 226
+    }, {
+      "utf8": " मुझे",
+      "tOffsetMs": 900,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कोई",
+      "tOffsetMs": 1079,
+      "acAsrConf": 226
+    }, {
+      "utf8": " परेशानी",
+      "tOffsetMs": 1260,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हटा",
+      "tOffsetMs": 1820,
+      "acAsrConf": 188
+    }, {
+      "utf8": " दीजिए",
+      "tOffsetMs": 2820,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 429110,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 429120,
+    "dDurationMs": 4699,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कभी",
+      "acAsrConf": 226
+    }, {
+      "utf8": " प्रश्न",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 431210,
+    "dDurationMs": 2609,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 431220,
+    "dDurationMs": 5900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "दावा",
+      "acAsrConf": 226
+    }, {
+      "utf8": " मिली",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    }, {
+      "utf8": " कड़वी",
+      "tOffsetMs": 900,
+      "acAsrConf": 226
+    }, {
+      "utf8": " दावा",
+      "tOffsetMs": 1380,
+      "acAsrConf": 226
+    }, {
+      "utf8": " है",
+      "tOffsetMs": 1560,
+      "acAsrConf": 226
+    }, {
+      "utf8": " रोग",
+      "tOffsetMs": 1740,
+      "acAsrConf": 226
+    }, {
+      "utf8": " ठीक",
+      "tOffsetMs": 2039,
+      "acAsrConf": 226
+    }, {
+      "utf8": " हो",
+      "tOffsetMs": 2220,
+      "acAsrConf": 226
+    }, {
+      "utf8": " जाएगा",
+      "tOffsetMs": 2400,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 433809,
+    "dDurationMs": 3311,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 433819,
+    "dDurationMs": 3301,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "कोई",
+      "acAsrConf": 226
+    }, {
+      "utf8": " प्रश्न",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  } ]
+}
